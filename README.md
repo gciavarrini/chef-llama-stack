@@ -69,19 +69,6 @@ culinary-travel-intelligence/
    cd 01-basic-inference
    python simple_chat.py
    ```
-
-## Progress Tracking
-
-- [x] Project Setup & Configuration
-- [x] Basic Inference Implementation
-- [x] Memory System Integration
-- [x] Safety Shield Configuration
-- [x] Agent Framework Development
-- [x] Tool Integration Examples
-- [x] Fine-tuning Pipeline
-- [x] RAG Application Development
-- [x] Documentation & Tutorials
-
 ## Resources
 
 - [Llama Stack Documentation](https://llama-stack.readthedocs.io/)
